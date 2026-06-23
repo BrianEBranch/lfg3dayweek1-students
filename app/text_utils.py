@@ -16,11 +16,10 @@ def normalize_priority(priority: str) -> str:
     return value if value in allowed else "medium"
 
 def clean_title(title: str) -> str:
-    cleaned = title.strip()
-    if not cleaned:
+    if(not title.strip()):
         raise ValueError("Title cannot be empty")
 
-    return cleaned
+    return title.strip()
 
 if __name__ == "__main__":
-    clean_title(" ")
+    print(clean_title(" "))
