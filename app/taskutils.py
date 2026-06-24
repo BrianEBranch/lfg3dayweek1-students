@@ -8,7 +8,7 @@ Run:
 """
 
 from __future__ import annotations
-from text_utils import clean_title, normalize_text
+from app.text_utils import clean_title, normalize_text
 import os
 
 ALLOWED_PRIORITIES = {"low", "medium", "high"}

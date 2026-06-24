@@ -17,7 +17,7 @@ def normalize_priority(priority: str) -> str:
 
 def clean_title(title: str) -> str:
     if(not title.strip()):
-        raise ValueError("Title cannot be empty")
+        raise InvalidTaskError("Title cannot be empty")
 
     return title.strip()
 
